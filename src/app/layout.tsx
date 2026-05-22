@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AI Engineer | Portfolio",
+  title: "Anandu Biny | AI Engineer Software Developer Frontend Engineer",
   description: "Building intelligent digital experiences.",
 };
 
