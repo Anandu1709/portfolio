@@ -81,7 +81,7 @@ export default function Landing() {
 
   return (
     <section
-      className={`${anton.variable} ${inter.variable} relative min-h-[110vh] md:min-h-[150vh] overflow-x-hidden bg-[#f4f4f1] text-black`}
+      className={`${anton.variable} ${inter.variable} relative min-h-[115vh] lg:min-h-[130vh] overflow-x-hidden bg-[#111111] text-black`}
     >
       {/* BACKGROUND IMAGE */}
       <div
@@ -91,7 +91,7 @@ export default function Landing() {
           bg-cover
           bg-center
           blur-[3px]
-          scale-[1.02]
+          scale-[1.05]
         "
       />
 
@@ -150,8 +150,8 @@ export default function Landing() {
       </header>
 
       {/* MAIN CONTENT */}
-      <div className="relative z-20 flex min-h-[75vh] md:min-h-[85vh] flex-col justify-center px-6 md:px-12">
-        <div className="flex flex-col items-center justify-center w-full relative min-h-[60vh]">
+      <div className="relative z-20 flex min-h-[90vh] lg:min-h-screen flex-col justify-center px-6 md:px-12">
+        <div className="flex flex-col items-center justify-center w-full relative -mt-16 lg:-mt-24">
 
           {/* CENTERED TEXT */}
           <motion.div
@@ -294,7 +294,7 @@ export default function Landing() {
       </div>
 
       {/* BOTTOM MARQUEE (Between center grids) */}
-      <div className="absolute top-[75%] left-0 w-full md:left-[25%] md:w-[50%] h-32 border-y border-black/10 flex items-center z-20">
+      <div className="absolute bottom-16 lg:bottom-8 left-0 w-full md:left-[25%] md:w-[50%] h-32 border-y border-black/10 flex items-center z-20">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 border border-white/10 px-6 py-2 text-xs tracking-[0.25em] font-mono font-light backdrop-blur-md bg-black/60 text-white z-30">
           <div className="absolute inset-0 opacity-30 mix-blend-overlay pointer-events-none bg-[url('https://grainy-gradients.vercel.app/noise.svg')]" />
           <div className="absolute -top-[1px] -left-[1px] w-2 h-2 border-t-2 border-l-2 border-white" />

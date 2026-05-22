@@ -225,7 +225,8 @@ export default function SkillsSection() {
         ${inter.variable}
         ${pixelify.variable}
         relative
-        h-[250vh]
+        h-[300vh]
+        md:h-[250vh]
         bg-[#0a0a0a]
         text-white
       `}
@@ -334,7 +335,8 @@ export default function SkillsSection() {
         <div
           className="
             mx-auto
-            mt-[32vh]
+            mt-[20vh]
+            md:mt-[32vh]
             grid
             w-full
             max-w-[1700px]
@@ -348,7 +350,7 @@ export default function SkillsSection() {
           <div
             className="
               relative
-              h-[350px]
+              h-[400px]
               lg:h-[500px]
               w-full
             "
@@ -376,7 +378,7 @@ export default function SkillsSection() {
             className="
               relative
               flex
-              h-[350px]
+              h-[400px]
               lg:h-[500px]
               items-center
             "

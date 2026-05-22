@@ -243,7 +243,7 @@ export default function ResumeDrawer({ open, onClose }: ResumeDrawerProps) {
 
                   <div className="flex items-center gap-6 pt-5">
                     <Link
-                      href="https://anandu1709.github.io/ab/"
+                      href="https://portfolio-git-main-anandubiny-4895s-projects.vercel.app/"
                       target="_blank"
                       className="text-white/50 transition-all duration-300 hover:text-white hover:scale-110"
                     >
