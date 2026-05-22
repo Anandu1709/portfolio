@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, Variants } from "framer-motion";
 import { ArrowUpRight, Menu, Plus, Phone, Mail, MapPin, X } from "lucide-react";
 import { Anton, Inter, Pixelify_Sans } from "next/font/google";
 import ResumeDrawer from "@/components/resume-drawer";
@@ -40,7 +40,7 @@ const navItems = [
   { label: "CONTACT", id: "contact" },
 ];
 
-const container = {
+const container: Variants = {
   hidden: {},
   show: {
     transition: {
@@ -49,7 +49,7 @@ const container = {
   },
 };
 
-const item = {
+const item: Variants = {
   hidden: {
     opacity: 0,
     y: 120,
